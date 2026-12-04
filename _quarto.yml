@@ -29,6 +29,9 @@ website:
           - text: "Lexifer Plus"
             href: "https://keras-saryan.github.io/lexifer-plus/"
             target: "_blank"
+          - text: "Lexurgy Red"
+            href: "https://lexurgy-red.vercel.app/sc"
+            target: "_blank"
     right:
       - text: "{{< fa brands github size=lg >}}"
         href: https://github.com/keras-saryan
